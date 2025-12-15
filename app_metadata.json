@@ -1,0 +1,214 @@
+{
+  "appgroup_id": "68b01865229cf6da13f04ed2",
+  "appgroup_name": "Gemeinsam Einkaufen & Preise Vergleichen",
+  "apps": {
+    "einkaufsgruppe": {
+      "app_id": "68b018529eaac120e9fe58e9",
+      "name": "Einkaufsgruppe",
+      "controls": {
+        "gruppenname": {
+          "identifier": "gruppenname",
+          "label": "Name der Gruppe",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "organisator_vorname": {
+          "identifier": "organisator_vorname",
+          "label": "Vorname des Organisators",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "datum": {
+          "identifier": "datum",
+          "label": "Datum der Gruppenerstellung",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date"
+        },
+        "organisator_nachname": {
+          "identifier": "organisator_nachname",
+          "label": "Nachname des Organisators",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        }
+      }
+    },
+    "produkte": {
+      "app_id": "68b018f79fc79c98846d08ed",
+      "name": "Produkte",
+      "controls": {
+        "produktname": {
+          "identifier": "produktname",
+          "label": "Produktname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "menge": {
+          "identifier": "menge",
+          "label": "Menge",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "einheit": {
+          "identifier": "einheit",
+          "label": "Einheit",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "stueck": "Stueck",
+            "kg": "kg",
+            "g": "g",
+            "l": "l",
+            "ml": "ml",
+            "packung": "Packung"
+          }
+        },
+        "notiz": {
+          "identifier": "notiz",
+          "label": "Notiz",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    },
+    "produkt": {
+      "app_id": "68b0185544cf788584b0d063",
+      "name": "Produkt",
+      "controls": {
+        "einkaufsgruppe": {
+          "identifier": "einkaufsgruppe",
+          "label": "Einkaufsgruppe ausw\u00e4hlen",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/68b018529eaac120e9fe58e9"
+        },
+        "produktname": {
+          "identifier": "produktname",
+          "label": "Produktname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "menge": {
+          "identifier": "menge",
+          "label": "Menge",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "einheit": {
+          "identifier": "einheit",
+          "label": "Einheit",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "stueck": "Stueck",
+            "kg": "kg",
+            "g": "g",
+            "l": "l",
+            "ml": "ml",
+            "packung": "Packung"
+          }
+        },
+        "notiz": {
+          "identifier": "notiz",
+          "label": "Notiz",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    },
+    "preiseintrag": {
+      "app_id": "68b01856500907a02beb9169",
+      "name": "Preiseintrag",
+      "controls": {
+        "preis": {
+          "identifier": "preis",
+          "label": "Preis (in Euro)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "bemerkung": {
+          "identifier": "bemerkung",
+          "label": "Bemerkung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "produktname": {
+          "identifier": "produktname",
+          "label": "Produktname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        }
+      }
+    },
+    "preise": {
+      "app_id": "68b018f9a4dbee45e5211894",
+      "name": "Preise",
+      "controls": {
+        "produkt": {
+          "identifier": "produkt",
+          "label": "Produkt",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/68b018f79fc79c98846d08ed"
+        },
+        "anbieter": {
+          "identifier": "anbieter",
+          "label": "Anbieter / Gesch\u00e4ft",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "preis": {
+          "identifier": "preis",
+          "label": "Preis (in Euro)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "bemerkung": {
+          "identifier": "bemerkung",
+          "label": "Bemerkung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Einkaufsgruppe",
+      "Produkte",
+      "Produkt",
+      "Preiseintrag",
+      "Preise"
+    ]
+  }
+}
